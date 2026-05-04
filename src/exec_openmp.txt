@@ -1,0 +1,3 @@
+Compilando: gcc omp_hello.c -fopenmp -o teste
+
+Executando: ./teste
